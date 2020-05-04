@@ -30,7 +30,7 @@ daum/mapjsapi/postcode kakao.maps <br>
 ![기능정의서](https://user-images.githubusercontent.com/56239469/80931318-faa66680-8df3-11ea-8aa7-51f06cd194e6.png)
 #### Project Source Explorer
 ![Project Source Explorer](https://user-images.githubusercontent.com/56239469/80930531-152a1100-8def-11ea-969b-76a5b444e7c5.png)
-#### 시연
+#### 핵심기능 시연
 ![1](https://user-images.githubusercontent.com/56239469/80930536-207d3c80-8def-11ea-9b17-52444356a517.png)
 ![2](https://user-images.githubusercontent.com/56239469/80930567-57535280-8def-11ea-9ee9-7ac359990a72.png)
 ![3](https://user-images.githubusercontent.com/56239469/80930599-8c5fa500-8def-11ea-81db-63d42f8ae596.png)
